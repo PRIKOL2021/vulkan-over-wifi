@@ -1,0 +1,22 @@
+[package]
+name = "vkremote-wire"
+version = "0.1.0"
+edition = "2021"
+
+[features]
+frame-encode = ["dep:jpeg-encoder"]
+frame-decode = ["dep:zune-core", "dep:zune-jpeg"]
+
+[dependencies]
+jpeg-encoder = { version = "0.7", optional = true, features = ["simd"] }
+zune-core = { version = "0.5", optional = true }
+zune-jpeg = { version = "0.5", optional = true }
+serde = { workspace = true }
+serde_bytes = "0.11"
+postcard = { workspace = true }
+zstd = { workspace = true }
+xxhash-rust = { workspace = true }
+thiserror = { workspace = true }
+anyhow = { workspace = true }
+byteorder = { workspace = true }
+tokio = { workspace = true }
