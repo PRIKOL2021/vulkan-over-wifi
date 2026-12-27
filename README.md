@@ -15,7 +15,9 @@ An experimental Rust Vulkan driver and Linux renderer derived from [rover-001/gp
 | Vulkan developer | Probe a remote device and check which calls an application needs | Device enumeration tested. Application support varies. |
 | Teacher or student | Compare partial buffer updates with fully changing data | Runnable on a CPU without a GPU server. |
 
-[See the office workflow and experiments to try](USE_CASES.md). The current prototype supports a single trusted session. Only use it on machines you control.
+The current prototype supports a single trusted session. Only use it on machines you control.
+
+[Explore the office workflow](USE_CASES.md) · [Suggest a use case](https://github.com/PRIKOL2021/vulkan-over-wifi/issues/new?template=workload.yml) · [Share a test result](https://github.com/PRIKOL2021/vulkan-over-wifi/issues/new?template=report.yml)
 
 ## Can I play a Windows game on the remote GPU?
 

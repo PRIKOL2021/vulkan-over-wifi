@@ -1,12 +1,12 @@
 # Contributing
 
-You can help with one computer, even if it has no discrete GPU. Start with the [CPU example](README.md#try-it-on-a-cpu). A slower result is just as useful as a faster one.
+You can help with one computer, even if it has no discrete GPU. Start with the [CPU example](README.md#try-it-on-a-cpu). A slower result is just as useful as a faster one. You can also [suggest a workload](https://github.com/PRIKOL2021/vulkan-over-wifi/issues/new?template=workload.yml) before running tests.
 
 ## Share a measurement
 
 1. Note the commit, OS, CPU architecture and the test path. Add the GPU model and driver version for GPU tests. A general description like Wi-Fi or Ethernet is enough.
 2. Run the exact comparison in [BUILD.md](BUILD.md). Keep the same resolution, image quality, driver, location and power settings for the whole sequence. Keep the viewer open, including slow runs. Report interruptions separately. Avoid selecting only the fastest run.
-3. [Open an issue](https://github.com/PRIKOL2021/vulkan-over-wifi/issues/new), paste the three CPU rows or the Markdown table from `wifi.py compare`, and mention any visible artifacts. If it failed, include only the short redacted error and the last successful step.
+3. [Open a test report](https://github.com/PRIKOL2021/vulkan-over-wifi/issues/new?template=report.yml), paste the three CPU rows or the Markdown table from `wifi.py compare`, and mention any visible artifacts. If it failed, include only the short redacted error and the last successful step.
 4. Remove hostnames, usernames, addresses, local paths and any session information before posting. Never upload captures of GPU memory, game data, SSH settings, full logs or private keys.
 
 ## Propose a change

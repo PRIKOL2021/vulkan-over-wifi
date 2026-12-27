@@ -1,5 +1,7 @@
 ## Workload idea or measured result?
 
+Use the [workload form](https://github.com/PRIKOL2021/vulkan-over-wifi/issues/new?template=workload.yml) for ideas or the [test report form](https://github.com/PRIKOL2021/vulkan-over-wifi/issues/new?template=report.yml) for results and compatibility problems.
+
 For a [workload proposal](https://github.com/PRIKOL2021/vulkan-over-wifi/blob/main/USE_CASES.md), describe the application, graphics API, number of users, what changes between frames and how you would measure success. Mark it as untested and skip the test sections below if you have no measurements yet.
 
 ## What did you try?

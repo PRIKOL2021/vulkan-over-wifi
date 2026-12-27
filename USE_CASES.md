@@ -34,4 +34,6 @@ Before sharing hardware across users, isolate processes, restrict project access
 
 ## Suggest a workload
 
-[Open an issue](https://github.com/PRIKOL2021/vulkan-over-wifi/issues/new) with the application and rendering API, what stays on the client, what changes between frames, and the metric that matters to you. Label a proposal as untested. For measured results include a local baseline and the slow runs. Share only anonymized numbers and public sample references. Keep private scenes, captures and credentials off GitHub.
+[Suggest a use case](https://github.com/PRIKOL2021/vulkan-over-wifi/issues/new?template=workload.yml) with the application and rendering API, what stays on the client, what changes between frames, and the metric that matters to you. An untested idea is welcome.
+
+If you [share a test result](https://github.com/PRIKOL2021/vulkan-over-wifi/issues/new?template=report.yml), include a local baseline and the slow runs. Share only anonymized numbers and public sample references. Keep private scenes, captures and credentials off GitHub.
