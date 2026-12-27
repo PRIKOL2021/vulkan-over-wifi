@@ -1,0 +1,23 @@
+[package]
+name = "vkremote-server"
+version = "0.1.0"
+edition = "2021"
+
+[features]
+codec-lab = ["vkremote-wire/frame-decode"]
+buffer-study = []
+
+[dependencies]
+vkremote-wire = { path = "../wire", features = ["frame-encode"] }
+ash = { workspace = true }
+tokio = { workspace = true }
+tracing = { workspace = true }
+tracing-subscriber = { workspace = true }
+anyhow = { workspace = true }
+
+[target.'cfg(unix)'.dependencies]
+libc = "0.2"
+
+[dev-dependencies]
+zune-jpeg = "0.5"
+zune-core = "0.5"
