@@ -1,0 +1,41 @@
+name: Suggest a use case
+description: Propose a workload for a shared GPU or remote Vulkan. No benchmark is required.
+body:
+  - type: markdown
+    attributes:
+      value: |
+        An idea is enough. Please describe a generic example and keep company names, private projects, network details and customer data out of this public issue.
+  - type: textarea
+    id: task
+    attributes:
+      label: What would you like to do?
+      description: Which application or graphics API would you use? Include the number of people if they would share a card.
+      placeholder: Two artists share a GPU. One renders an animation while the other previews material changes.
+    validations:
+      required: true
+  - type: dropdown
+    id: workflow
+    attributes:
+      label: Which workflow is closest?
+      options:
+        - Shared render jobs
+        - Interactive viewport on a laptop
+        - Testing an application on a remote GPU
+        - Learning or measuring the protocol
+        - Something else or unsure
+  - type: textarea
+    id: data
+    attributes:
+      label: What changes during the work?
+      description: What can stay on the GPU host? What should move across the network?
+      placeholder: Keep geometry on the server. Send the edited material and return a preview.
+  - type: textarea
+    id: success
+    attributes:
+      label: How would you judge the result?
+      placeholder: Measure preview wait time during a long render and how many final frames finish per hour.
+  - type: textarea
+    id: evidence
+    attributes:
+      label: What have you tried so far?
+      description: Leave blank for an untested idea. Only share public sample references and anonymized results.

@@ -1,0 +1,42 @@
+name: Share a test or a compatibility problem
+description: Report a benchmark, build problem, failed launch or incorrect frame.
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Slower runs and failed launches are useful. Remove usernames, addresses, local paths and secrets. Keep full logs, command captures, SSH configuration and game files private.
+  - type: dropdown
+    id: path
+    attributes:
+      label: Test path
+      options:
+        - CPU upload example
+        - Build or installation
+        - Vulkan device probe
+        - Linux game with Windows viewer
+        - Windows game with Linux GPU
+        - Another application or test
+    validations:
+      required: true
+  - type: input
+    id: revision
+    attributes:
+      label: Commit or version
+      description: A short public commit ID is enough.
+  - type: textarea
+    id: environment
+    attributes:
+      label: Hardware and software
+      description: Include the relevant operating systems, CPU, GPU, driver, network type and rendering settings. Skip anything irrelevant to this test.
+  - type: textarea
+    id: outcome
+    attributes:
+      label: What happened?
+      description: Describe the steps, expected result and actual result. For a failed launch include the last successful step and a short redacted error.
+    validations:
+      required: true
+  - type: textarea
+    id: measurements
+    attributes:
+      label: Measurements
+      description: Paste all three CPU rows or the full Markdown table from wifi.py compare. Mention slow runs, visible artifacts, interruptions or dropped frames.
