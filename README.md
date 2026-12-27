@@ -2,7 +2,20 @@
 
 An experimental Rust Vulkan driver and Linux renderer derived from [rover-001/gpu-mesh](https://github.com/rover-001/gpu-mesh/tree/6e8f92cf50d4098179854c2670aad0814ecb341d). The goal is to run a Vulkan application on a laptop, execute its graphics commands on a Linux GPU and return the picture over a private network.
 
-[Build and run](BUILD.md) · [Compatibility and failed launches](COMPATIBILITY.md) · [Measurements](BENCHMARKS.md) · [Contribute](CONTRIBUTING.md) · [MIT](LICENSE)
+[Use cases](USE_CASES.md) · [Build and run](BUILD.md) · [Compatibility and failed launches](COMPATIBILITY.md) · [Measurements](BENCHMARKS.md) · [Contribute](CONTRIBUTING.md) · [MIT](LICENSE)
+
+## What could you use it for?
+
+**A shared GPU for a small design office** is one direction we want to explore. Imagine one artist checking a material from a laptop while a colleague submits an animation from another desk. They could keep working on their own machines while a server schedules the GPU work. A busy card still has a queue. The useful question is how quickly a short preview can get through a long render.
+
+| Who | What to try | Status |
+| --- | --- | --- |
+| Design team | Send final renders to a shared worker and reserve time for previews | Proposal. Job scheduling and user isolation are missing. |
+| Laptop owner | Watch a Linux GPU render a fixed OpenArena scene over Wi-Fi | Tested with a Windows viewer. The GPU rendered at 4K and returned 720p video. |
+| Vulkan developer | Probe a remote device and check which calls an application needs | Device enumeration tested. Application support varies. |
+| Teacher or student | Compare partial buffer updates with fully changing data | Runnable on a CPU without a GPU server. |
+
+[See the office workflow and experiments to try](USE_CASES.md). The current prototype supports a single trusted session. Only use it on machines you control.
 
 ## Can I play a Windows game on the remote GPU?
 

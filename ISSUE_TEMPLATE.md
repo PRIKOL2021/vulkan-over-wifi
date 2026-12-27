@@ -1,3 +1,7 @@
+## Workload idea or measured result?
+
+For a [workload proposal](https://github.com/PRIKOL2021/vulkan-over-wifi/blob/main/USE_CASES.md), describe the application, graphics API, number of users, what changes between frames and how you would measure success. Mark it as untested and skip the test sections below if you have no measurements yet.
+
 ## What did you try?
 
 - Commit and operating systems
